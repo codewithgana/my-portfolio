@@ -1,438 +1,138 @@
-
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Ganesh Patil | Developer Portfolio</title>
-
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <meta name="description" content="Ganesh Patil — Computer Engineering student and aspiring developer.">
+  <title>Ganesh Patil — Creative Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Oswald:wght@500;600;700&family=Playfair+Display:ital,wght@1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
 </head>
-
 <body>
+  <div class="loader" aria-label="Loading portfolio">
+    <span class="loader-mark">GP<span>✳</span></span>
+    <div class="loader-bottom"><span>PORTFOLIO / 2026</span><strong><span id="load-number">0</span>%</strong></div>
+    <div class="loader-line"><i></i></div>
+  </div>
 
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="logo">Ganesh<span>.</span></div>
-
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Ganesh Patil home">GP<span>✳</span></a>
+    <span class="header-note">COMPUTER ENGINEERING STUDENT<br>ASPIRING DEVELOPER</span>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav">
+      <a href="#about">ABOUT</a><a href="#expertise">EXPERTISE</a><a href="#work">WORK</a><a href="#education">JOURNEY</a><a href="#contact">CONTACT <sup>↗</sup></a>
     </nav>
+  </header>
 
-    <!-- Hero Section -->
+  <main>
     <section class="hero" id="home">
-
-        <div class="hero-content">
-
-            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
-
-            <h1>Hello, I'm <span>Ganesh Patil</span></h1>
-
-            <h2>Computer Engineering Student</h2>
-
-            <p class="description">
-                I am passionate about programming,
-                web development and software development.
-                I enjoy learning new technologies and
-                building creative projects.
-            </p>
-
-            <a href="#about" class="btn">Explore More</a>
-
+      <div class="hero-topline"><span>INDEPENDENT MIND. CONSTANTLY LEARNING.</span><span>INDIA · 2026</span></div>
+      <div class="hello-script">hello<span>.</span></div>
+      <div class="hero-title-wrap">
+        <p class="hero-kicker">I'M GANESH PATIL —</p>
+        <h1 class="hero-title"><span>CREATIVE</span><small>COMPUTER ENGINEERING STUDENT</small></h1>
+        <div class="hero-bottom">
+          <h2>DEVELOPER<span>↗</span></h2>
+          <p>Curious about technology.<br>Focused on building what’s next.</p>
+          <a class="round-link" href="#about" aria-label="Scroll to about section">↓</a>
         </div>
-
-        <div class="hero-image">
-            <img src="image/portfolio-banner.png"
-                 alt="Ganesh Patil Portfolio Banner">
-        </div>
-
+      </div>
+      <div class="hero-index"><span>01 / 05</span><span>SCROLL TO EXPLORE ↓</span></div>
     </section>
 
-    
-<!-- About Section -->
-<section class="about" id="about">
-
-    <p class="section-tag">GET TO KNOW ME</p>
-
-    <h2>About <span>Me</span></h2>
-
-    <div class="about-content">
-
-        <h3>Computer Engineering Student & Aspiring Developer</h3>
-
-        <p>
-            Hello! I'm Ganesh Patil, a Computer Engineering
-            student passionate about technology and software
-            development.
-
-            Currently, I am learning Java programming,
-            SQL, HTML, CSS and JavaScript.
-
-            I enjoy solving programming problems, exploring
-            new technologies and building practical projects.
-
-            My goal is to become a Full Stack Java Developer
-            and continuously improve my technical skills.
-        </p>
-
-    </div>
-
-</section>
-
-
-<!-- Skills Section -->
-<section class="skills" id="skills">
-
-    <p class="section-tag">MY TECHNICAL EXPERTISE</p>
-
-    <h2>Technical <span>Skills</span></h2>
-
-    <p class="skills-description">
-        Technologies and tools I am learning and
-        practicing as a Computer Engineering student.
-    </p>
-
-    <div class="skills-grid">
-
-        <div class="skill-card">
-            <div class="skill-icon">☕</div>
-            <h3>Java</h3>
-            <p>Object Oriented Programming</p>
-            <span class="skill-level">Learning & Practicing</span>
+    <section class="about-section dark-section" id="about">
+      <div class="section-top"><span>01 — A LITTLE ABOUT ME</span><span>THE PERSON BEHIND THE CODE</span></div>
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="portrait-frame">
+            <img src="image/portfolio-banner.png" alt="Ganesh Patil" onerror="this.style.display='none';this.nextElementSibling.style.display='grid';">
+            <div class="portrait-fallback">GP<span>✳</span></div>
+          </div>
+          <span class="vertical-note">LEARN / BUILD / REPEAT</span>
         </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">🌐</div>
-            <h3>HTML</h3>
-            <p>Web Page Structure</p>
-            <span class="skill-level">Learning & Practicing</span>
+        <div class="about-copy">
+          <p class="eyebrow gold">WHO I AM</p>
+          <h2>I BUILD DIGITAL<br>WORLDS WHILE<br><em>LEARNING</em> THE CODE.</h2>
+          <p class="body-copy">Hello! I'm Ganesh Patil, a Computer Engineering student passionate about technology and software development. I enjoy exploring new technologies, solving programming problems and building practical projects.</p>
+          <p class="body-copy">Currently, I am learning Java programming, SQL, HTML, CSS and JavaScript. My goal is to become a Full Stack Java Developer and keep improving through hands-on work.</p>
+          <a class="text-link" href="#contact">LET'S CONNECT <span>↗</span></a>
         </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">🎨</div>
-            <h3>CSS</h3>
-            <p>Web Design & Styling</p>
-            <span class="skill-level">Learning & Practicing</span>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">⚡</div>
-            <h3>JavaScript</h3>
-            <p>Interactive Web Development</p>
-            <span class="skill-level">Learning</span>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">🗄️</div>
-            <h3>SQL</h3>
-            <p>Database & Query Management</p>
-            <span class="skill-level">Learning & Practicing</span>
-        </div>
-
-        <div class="skill-card">
-            <div class="skill-icon">🔧</div>
-            <h3>Git & GitHub</h3>
-            <p>Version Control</p>
-            <span class="skill-level">Learning</span>
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- Projects Section -->
-<section id="projects">
-    <div class="projects-container">
-
-        <h2 class="section-title">My <span>Projects</span></h2>
-
-        <p class="projects-description">
-            Here are some projects that showcase my
-            learning and development journey.
-        </p>
-
-        <div class="projects-grid">
-
-            <!-- Project 1 -->
-            <div class="project-card">
-                <div class="project-icon">🌐</div>
-                <h3>Personal Portfolio</h3>
-                <p>
-                    A personal portfolio website designed
-                    to showcase my skills, education and projects.
-                </p>
-                <div class="project-tech">
-                    <span>HTML</span>
-                    <span>CSS</span>
-                </div>
-            </div>
-
-            <!-- Project 2 -->
-            <div class="project-card">
-                <div class="project-icon">🗄️</div>
-                <h3>Student Database</h3>
-                <p>
-                    A database project to store and manage
-                    student information using SQL queries.
-                </p>
-                <div class="project-tech">
-                    <span>SQL</span>
-                    <span>Database</span>
-                </div>
-            </div>
-
-            <!-- Project 3 -->
-            <div class="project-card">
-                <div class="project-icon">☕</div>
-                <h3>Java Application</h3>
-                <p>
-                    A beginner Java application demonstrating
-                    object-oriented programming concepts.
-                </p>
-                <div class="project-tech">
-                    <span>Java</span>
-                    <span>OOP</span>
-                </div>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-
-
-<!-- Education Section -->
-<section id="education">
-
-    <div class="education-container">
-
-        <h2 class="education-title">
-            My <span>Education</span>
-        </h2>
-
-        <p class="education-description">
-            My academic journey and qualifications.
-        </p>
-
-        <div class="education-grid">
-
-            <!-- College Education -->
-            <div class="education-card">
-
-                <div class="education-icon">🎓</div>
-
-                <h3>Bachelor of Engineering</h3>
-
-                <h4>Computer Engineering</h4>
-
-                <p>
-                    Shri Anandrao Abitkar College
-                    of Engineering, Pal.
-                </p>
-
-                <span class="education-status">
-                    Currently Pursuing
-                </span>
-
-            </div>
-
-            <!-- Higher Secondary -->
-            <div class="education-card">
-
-                <div class="education-icon">📚</div>
-
-                <h3>Higher Secondary Education</h3>
-
-                <h4>12th Standard (HSC)</h4>
-
-                <p>
-                    Shri Anandrao Junior College,
-        Gargoti
-                </p>
-
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- CERTIFICATIONS SECTION -->
-<section id="certifications">
-
-    <div class="certifications-container">
-
-        <h2 class="certifications-title">
-            My <span>Certifications</span>
-        </h2>
-
-        <p class="certifications-description">
-            My achievements and continuous learning journey.
-        </p>
-
-        <div class="certifications-grid">
-
-            <div class="certificate-card">
-                <div class="certificate-icon">🏆</div>
-                <h3>Web Development Professional Certificate</h3>
-                <h4>Unified Mentor</h4>
-                <p>
-                    Successfully completed the Web Development
-                    Professional Certificate.
-                </p>
-                <div class="certificate-details">
-                    <span>01 November 2026</span>
-                    <span>Web Development</span>
-                </div>
-                <span class="certificate-status">Completed</span>
-            </div>
-
-            <div class="certificate-card">
-                <div class="certificate-icon">☸️</div>
-                <h3>Fundamentals of Docker & Kubernetes</h3>
-                <h4>Scaler Masterclass</h4>
-                <p>
-                    Participated in the Docker and Kubernetes
-                    Masterclass.
-                </p>
-                <div class="certificate-details">
-                    <span>05 November 2026</span>
-                    <span>Docker · Kubernetes</span>
-                </div>
-                <span class="certificate-status">Participation</span>
-            </div>
-
-            <div class="certificate-card">
-                <div class="certificate-icon">🤖</div>
-                <h3>Introduction to Generative AI Studio</h3>
-                <h4>Google Cloud · Simplilearn SkillUp</h4>
-                <p>
-                    Successfully completed an online course
-                    on Introduction to Generative AI Studio.
-                </p>
-                <div class="certificate-details">
-                    <span>26 November 2026</span>
-                    <span>Generative AI</span>
-                </div>
-                <span class="certificate-status">Completed</span>
-            </div>
-
-        </div>
-    </div>
-</section>
-
-
-<!-- CONTACT SECTION -->
-
-<section id="contact">
-
-    <div class="contact-container">
-
-        <h2 class="contact-title">
-            Contact <span>Me</span>
-        </h2>
-
-        <p class="contact-description">
-            Let's connect and build something amazing together.
-        </p>
-
-        <div class="contact-content">
-
-            <!-- Contact Information -->
-
-            <div class="contact-info">
-
-                <h3>Let's Connect</h3>
-
-                <p>
-                    I am always interested in learning,
-                    collaborating and exploring new opportunities.
-                </p>
-
-                <a href="mailto:gp505117@gmail.com"
-                   class="contact-link">
-                    <span>📧</span>
-                    Email Me
-                </a>
-
-                <a href="https://www.linkedin.com/in/ganesh-patil-093a05405/"
-                   target="_blank"
-                   class="contact-link">
-                    <span>💼</span>
-                    LinkedIn
-                </a>
-
-                
-
-            </div>
-
-
-            <!-- Contact Form -->
-
-            <form class="contact-form"
-                  action="mailto:your-email@gmail.com"
-                  method="post"
-                  enctype="text/plain">
-
-                <h3>Send Me a Message</h3>
-
-                <input type="text"
-                       name="Name"
-                       placeholder="Your Name"
-                       required>
-
-                <input type="email"
-                       name="Email"
-                       placeholder="Your Email"
-                       required>
-
-                <textarea name="Message"
-                          rows="6"
-                          placeholder="Your Message"
-                          required></textarea>
-
-                <button type="submit">
-                    Send Message →
-                </button>
-
-            </form>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-
-        <h2>Contact <span>Me</span></h2>
-
-        <p>Let's connect and learn together!</p>
-
-        <a href="mailto:your-email@example.com" class="btn">
-            Email Me
-        </a>
-
+      </div>
+      <div class="about-stats">
+        <div><strong>8.9<span>+</span></strong><small>FY SEMESTER CGPA</small></div>
+        <div><strong>03</strong><small>NATIONAL POSTER PRESENTATIONS</small></div>
+        <div><strong>01</strong><small>FIRST-RANK ACHIEVEMENT</small></div>
+      </div>
     </section>
 
-    <footer>
-        <p>© 2026 Ganesh Patil | Personal Portfolio</p>
-    </footer>
+    <section class="expertise-section" id="expertise">
+      <div class="section-top"><span>02 — WHAT I'M LEARNING</span><span>TOOLS / TECHNOLOGY / CURIOSITY</span></div>
+      <div class="expertise-heading"><p class="eyebrow">MY EXPERTISE</p><h2>ALWAYS IN<br><em>PROGRESS.</em></h2><p class="expertise-intro">A growing toolkit, built one concept and one project at a time.</p></div>
+      <div class="skills-list">
+        <div class="skill-row"><span class="skill-no">01</span><div><h3>JAVA</h3><p>Object-oriented programming</p></div><span class="skill-state">LEARNING & PRACTICING</span><b>↗</b></div>
+        <div class="skill-row"><span class="skill-no">02</span><div><h3>HTML & CSS</h3><p>Web structure and visual styling</p></div><span class="skill-state">LEARNING & PRACTICING</span><b>↗</b></div>
+        <div class="skill-row"><span class="skill-no">03</span><div><h3>JAVASCRIPT</h3><p>Interactive web development</p></div><span class="skill-state">LEARNING</span><b>↗</b></div>
+        <div class="skill-row"><span class="skill-no">04</span><div><h3>SQL</h3><p>Database and query management</p></div><span class="skill-state">LEARNING & PRACTICING</span><b>↗</b></div>
+        <div class="skill-row"><span class="skill-no">05</span><div><h3>GIT & GITHUB</h3><p>Version control and collaboration</p></div><span class="skill-state">LEARNING</span><b>↗</b></div>
+      </div>
+      <div class="tool-strip"><span>ALSO EXPLORING</span><b>VS CODE</b><i>✳</i><b>GENERATIVE AI</b><i>✳</i><b>PROBLEM SOLVING</b></div>
+    </section>
 
-    <script src="script.js"></script>
+    <section class="work-section dark-section" id="work">
+      <div class="section-top"><span>03 — SELECTED WORK</span><span>SMALL STEPS. REAL PROGRESS.</span></div>
+      <div class="work-heading"><p class="eyebrow gold">A FEW THINGS I'VE BUILT</p><h2>MY <em>WORK.</em></h2><p>Projects from my learning journey. Each one helps me turn concepts into practice.</p></div>
+      <div class="project-grid">
+        <article class="project-card project-wide">
+          <div class="project-art art-portfolio"><span>GP✳</span><strong>MY<br>PORTFOLIO</strong><small>HTML / CSS</small></div>
+          <div class="project-meta"><div><span>01 / WEB DESIGN</span><h3>PERSONAL PORTFOLIO</h3><p>A personal website to introduce myself and showcase my learning journey.</p></div><span class="project-arrow">↗</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-database"><span>DATA / 001</span><strong>STUDENT<br>DATABASE</strong><small>SQL · DATABASE</small></div>
+          <div class="project-meta"><div><span>02 / DATABASE</span><h3>STUDENT DATABASE</h3><p>A beginner database concept for managing student information using SQL queries.</p></div><span class="project-arrow">↗</span></div>
+        </article>
+        <article class="project-card">
+          <div class="project-art art-java"><span>JAVA / OOP</span><strong>OBJECT<br>ORIENTED</strong><small>JAVA</small></div>
+          <div class="project-meta"><div><span>03 / PROGRAMMING</span><h3>JAVA APPLICATION</h3><p>A beginner Java application demonstrating object-oriented programming concepts.</p></div><span class="project-arrow">↗</span></div>
+        </article>
+      </div>
+      <p class="work-footnote">MORE IDEAS IN PROGRESS — THIS SPACE WILL KEEP GROWING.</p>
+    </section>
 
+    <section class="journey-section" id="education">
+      <div class="section-top"><span>04 — THE JOURNEY SO FAR</span><span>EDUCATION / ACHIEVEMENTS</span></div>
+      <div class="journey-grid">
+        <div><p class="eyebrow">EDUCATION</p><h2>THE<br>FOUNDATION.</h2></div>
+        <div class="timeline">
+          <article><span>2024 — 2029</span><h3>BACHELOR OF ENGINEERING</h3><p>Computer Engineering<br>Shri Anandrao Abitkar College of Engineering, Pal</p><small>CURRENTLY PURSUING</small></article>
+          <article><span>HIGHER SECONDARY</span><h3>12TH STANDARD (HSC)</h3><p>Shri Anandrao Junior College, Gargoti</p></article>
+        </div>
+      </div>
+      <div class="awards">
+        <p class="eyebrow">RECOGNITION & LEARNING</p>
+        <div class="award-row"><span>01</span><div><h3>FIRST RANK — NATIONAL POSTER PRESENTATION</h3><p>First-year poster presentation achievement.</p></div><b>2025</b></div>
+        <div class="award-row"><span>02</span><div><h3>POSTER PRESENTATIONS</h3><p>Two additional national-level participation certificates.</p></div><b>2025</b></div>
+        <div class="award-row"><span>03</span><div><h3>WEB DEVELOPMENT PROFESSIONAL CERTIFICATE</h3><p>Unified Mentor · Completed</p></div><b>2026</b></div>
+        <div class="award-row"><span>04</span><div><h3>DOCKER & KUBERNETES MASTERCLASS</h3><p>Scaler · Participation</p></div><b>2026</b></div>
+        <div class="award-row"><span>05</span><div><h3>INTRODUCTION TO GENERATIVE AI STUDIO</h3><p>Google Cloud / Simplilearn SkillUp · Completed</p></div><b>2026</b></div>
+      </div>
+    </section>
+
+    <section class="contact-section dark-section" id="contact">
+      <div class="section-top"><span>05 — SAY HELLO</span><span>OPEN TO LEARNING & COLLABORATION</span></div>
+      <div class="contact-layout">
+        <div><p class="eyebrow gold">HAVE AN IDEA?</p><h2>LET'S CREATE<br>SOMETHING<br><em>MEANINGFUL.</em></h2><p class="contact-note">I'm always interested in learning, collaborating and exploring new opportunities.</p></div>
+        <div class="contact-details">
+          <a href="mailto:gp505117@gmail.com"><span>EMAIL</span><strong>gp505117@gmail.com</strong><b>↗</b></a>
+          <a href="https://www.linkedin.com/in/ganesh-patil-093a05405/" target="_blank" rel="noopener"><span>LINKEDIN</span><strong>LET'S CONNECT</strong><b>↗</b></a>
+          <a href="https://github.com/codewithgana" target="_blank" rel="noopener"><span>GITHUB</span><strong>VIEW MY CODE</strong><b>↗</b></a>
+        </div>
+      </div>
+      <footer><a class="brand" href="#home">GP<span>✳</span></a><span>DESIGNED & BUILT BY GANESH PATIL</span><a href="#home">BACK TO TOP ↑</a><small>© 2026 GANESH PATIL</small></footer>
+    </section>
+  </main>
 </body>
 </html>
-
