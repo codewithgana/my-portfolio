@@ -153,3 +153,9 @@ footer span,footer>a:last-of-type,footer small{font:9px var(--mono);letter-spaci
  footer{flex-wrap:wrap}footer span{order:3;width:100%}footer small{font-size:8px}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}.reveal{opacity:1;transform:none}}
+/* Display profile photo in natural colours */
+.portrait-frame img {
+    filter: none !important;
+    opacity: 1 !important;
+    mix-blend-mode: normal !important;
+}
